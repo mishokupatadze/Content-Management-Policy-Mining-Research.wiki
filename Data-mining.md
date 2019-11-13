@@ -8,7 +8,7 @@ https://gist.github.com/yanofsky/5436496
 
 http://adilmoujahid.com/posts/2014/07/twitter-analytics/
 
-facebook scraping is usually page based :/
+facebook scraping is usually page based 
  or a user
 i have found facebook scrapers but then it is not really possible to see all the posts made
  
